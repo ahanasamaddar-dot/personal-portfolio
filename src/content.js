@@ -100,9 +100,9 @@ const content = {
     heading: "Have an opportunity or idea?",
     message:
       "I'd love to connect. Feel free to reach out about internships, projects, collaborations, or just to say hello.",
-    email: "Add your preferred email",
-    linkedin: "https://www.linkedin.com/",
-    github: "https://github.com/"
+    email: "ahana.samaddar17@gmail.com",
+    linkedin: "www.linkedin.com/in/ahana-samaddar",
+    github: "https://github.com/ahanasamaddar-dot"
   }
 };
 
