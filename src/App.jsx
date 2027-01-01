@@ -5,6 +5,7 @@ import {
   Github,
   Linkedin,
   Mail,
+  FileText,
   Menu,
   X,
   MapPin,
@@ -54,7 +55,6 @@ function Header() {
           </a>
         ))}
         <a className="nav-contact" href="#contact" onClick={() => setMenuOpen(false)}>
-          Let's talk <ArrowUpRight size={15} />
         </a>
       </nav>
     </header>

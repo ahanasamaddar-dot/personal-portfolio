@@ -102,7 +102,8 @@ const content = {
       "I'd love to connect. Feel free to reach out about internships, projects, collaborations, or just to say hello.",
     email: "ahana.samaddar17@gmail.com",
     linkedin: "www.linkedin.com/in/ahana-samaddar",
-    github: "https://github.com/ahanasamaddar-dot"
+    github: "https://github.com/ahanasamaddar-dot",
+    resume: "/AHANA SAMADDAR RESUME.pdf",
   }
 };
 
