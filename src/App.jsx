@@ -232,13 +232,27 @@ function Contact() {
       <SectionHeading eyebrow="05 / CONTACT" title={content.contact.heading} />
       <div className="contact-panel">
         <p>{content.contact.message}</p>
+
         <a className="email-link" href={`mailto:${content.contact.email}`}>
           {content.contact.email} <ArrowUpRight size={18} />
         </a>
+
         <div className="social-links">
-          <a href={content.contact.linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={14} /></a>
-          <a href={content.contact.github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={14} /></a>
-          <a href={`mailto:${content.contact.email}`}><Mail size={17} /> Email <ArrowUpRight size={14} /></a>
+          <a href={content.contact.linkedin} target="_blank" rel="noreferrer">
+            <Linkedin size={17} /> LinkedIn <ArrowUpRight size={14} />
+          </a>
+
+          <a href={content.contact.github} target="_blank" rel="noreferrer">
+            <Github size={17} /> GitHub <ArrowUpRight size={14} />
+          </a>
+
+          <a href={`mailto:${content.contact.email}`}>
+            <Mail size={17} /> Email <ArrowUpRight size={14} />
+          </a>
+
+          <a href={content.contact.resume} target="_blank" rel="noreferrer">
+            <FileText size={17} /> Resume <ArrowUpRight size={14} />
+          </a>
         </div>
       </div>
     </section>
