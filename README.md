@@ -1,61 +1,89 @@
-# Ahana's Portfolio
 
-Personal portfolio built with React and Vite.
+# Ahana Samaddar | Personal Portfolio
 
-## Run locally
+Personal portfolio website showcasing my experience, projects, research, technical skills, and interests.
 
-1. Open this folder (`my-portfolio`) in VS Code.
-2. In the terminal, run:
+Built with React and Vite.
 
-   ```bash
-   npm install
-   npm run dev
-   ```
+## About
 
-3. Open the local URL shown in the terminal (usually http://localhost:5173).
+I'm an Informatics student at the University of Washington interested in software engineering, machine learning, data science, and cybersecurity.
 
-## Customize the site
+This portfolio highlights my academic background, research experience, technical projects, and ongoing learning.
 
-Most portfolio text and project information lives in `src/content.js`:
-- name, introduction, and availability
-- about and education
-- experience
-- project descriptions and project links
-- skills and contact links
+## Built With
 
-Add the GitHub URL for each existing project in that project's `link` field. The project repositories remain separate. This portfolio links to them; it does not move or copy their source code.
+- React
+- JavaScript
+- CSS
+- Vite
+- Git and GitHub
 
-Update the visual styling in `src/App.css` and `src/index.css`.
+## Features
 
-## Build
+- Responsive layout for desktop and mobile
+- About section and education background
+- Experience and research timeline
+- Interactive project cards with category filters
+- Expandable project descriptions
+- Technical skills organized by category
+- Contact links and downloadable resume
 
-```bash
-npm run build
-```
+## Run Locally
 
-## GitHub
-
-This folder retains its existing Git repository and `origin` remote. To publish your changes to the same GitHub repository:
+### 1. Clone the repository
 
 ```bash
-git status
-git add .
-git commit -m "Update portfolio website"
-git push
+git clone https://github.com/ahanasamaddar-dot/personal-portfolio.git
 ```
 
-Do not run `git init` or add a new remote. The existing GitHub connection is already configured.
+### 2. Navigate to the project folder
 
+```bash
+cd personal-portfolio
+```
 
-## Design direction
+### 3. Install dependencies
 
-This version combines an editorial visual foundation with interactive project browsing and a personal photography journal.
-
-### Add your photographs
-Place your own images in `public/photos/` using the filenames in `public/photos/README.txt`. The gallery includes a click-to-enlarge lightbox.
-
-### Run locally
 ```bash
 npm install
+```
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Project Structure
+
+```text
+personal-portfolio/
+├── public/
+│   └── AHANA SAMADDAR RESUME.pdf
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── content.js
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Contact
+
+- **Email:** ahana.samaddar17@gmail.com
+- **LinkedIn:** [Ahana Samaddar](https://www.linkedin.com/in/ahana-samaddar)
+- **GitHub:** [ahanasamaddar-dot](https://github.com/ahanasamaddar-dot)
+
+---
+
+Designed and built by Ahana Samaddar.
